@@ -1,0 +1,382 @@
+/* =============================================================================
+   LOCAL FONT DEFINITIONS
+   =============================================================================
+
+   AVAILABLE FONT FAMILIES:
+
+   TECH/FUTURISTIC:
+   - Orbitron          (--font-family-orbitron)     - Sci-fi display font
+   - Audiowide         (--font-family-audiowide)    - Wide tech display
+   - Quantico          (--font-family-quantico)     - Military/tech style
+   - Electrolize       (--font-family-electrolize)  - Digital display
+
+   CLEAN/MODERN:
+   - Roboto            (--font-family-roboto)       - Google's flagship
+   - Poppins           (--font-family-poppins)      - Geometric sans
+   - Montserrat        (--font-family-montserrat)   - Urban elegance
+   - Inter             (--font-family-inter)        - UI optimized
+
+   SCRIPT/DECORATIVE:
+   - Ballet            (--font-family-ballet)       - Elegant script
+   - Fleur de Leah     (--font-family-fleur)        - Romantic script
+   - Fasthand          (--font-family-fasthand)     - Handwritten
+   - Amatic SC         (--font-family-amatic)       - Hand-drawn
+   - Italianno         (--font-family-italianno)    - Formal script
+   - Dela Gothic One   (--font-family-dela)         - Bold display
+   - Rubik Glitch      (--font-family-rubik-glitch) - Glitch effect
+
+   HOW TO USE:
+   1. Use CSS variables: font-family: var(--font-family-orbitron);
+   2. Or utility classes: class="font-orbitron"
+
+   ============================================================================= */
+
+
+/* =============================================================================
+   TECH/FUTURISTIC FONTS
+   ============================================================================= */
+
+/* Orbitron - Sci-fi geometric display */
+@font-face {
+    font-family: 'Orbitron';
+    src: url('../fonts/orbitron/orbitron-v35-latin-regular.woff2') format('woff2');
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Orbitron';
+    src: url('../fonts/orbitron/orbitron-v35-latin-500.woff2') format('woff2');
+    font-weight: 500;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Orbitron';
+    src: url('../fonts/orbitron/orbitron-v35-latin-600.woff2') format('woff2');
+    font-weight: 600;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Orbitron';
+    src: url('../fonts/orbitron/orbitron-v35-latin-700.woff2') format('woff2');
+    font-weight: 700;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Orbitron';
+    src: url('../fonts/orbitron/orbitron-v35-latin-800.woff2') format('woff2');
+    font-weight: 800;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Orbitron';
+    src: url('../fonts/orbitron/orbitron-v35-latin-900.woff2') format('woff2');
+    font-weight: 900;
+    font-style: normal;
+    font-display: swap;
+}
+
+/* Audiowide - Wide tech display */
+@font-face {
+    font-family: 'Audiowide';
+    src: url('../fonts/audiowide/audiowide-v22-latin-regular.woff2') format('woff2');
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+}
+
+/* Quantico - Military/tech style */
+@font-face {
+    font-family: 'Quantico';
+    src: url('../fonts/quantico/quantico-v19-latin-regular.woff2') format('woff2');
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Quantico';
+    src: url('../fonts/quantico/quantico-v19-latin-700.woff2') format('woff2');
+    font-weight: 700;
+    font-style: normal;
+    font-display: swap;
+}
+
+/* Electrolize - Digital display */
+@font-face {
+    font-family: 'Electrolize';
+    src: url('../fonts/electrolize/electrolize-v20-latin-regular.woff2') format('woff2');
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+}
+
+
+/* =============================================================================
+   CLEAN/MODERN FONTS
+   ============================================================================= */
+
+/* Roboto - Google's flagship font */
+@font-face {
+    font-family: 'Roboto';
+    src: url('../fonts/roboto/roboto-v50-latin-300.woff2') format('woff2');
+    font-weight: 300;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Roboto';
+    src: url('../fonts/roboto/roboto-v50-latin-regular.woff2') format('woff2');
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Roboto';
+    src: url('../fonts/roboto/roboto-v50-latin-500.woff2') format('woff2');
+    font-weight: 500;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Roboto';
+    src: url('../fonts/roboto/roboto-v50-latin-700.woff2') format('woff2');
+    font-weight: 700;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Roboto';
+    src: url('../fonts/roboto/roboto-v50-latin-900.woff2') format('woff2');
+    font-weight: 900;
+    font-style: normal;
+    font-display: swap;
+}
+
+/* Poppins - Geometric sans-serif */
+@font-face {
+    font-family: 'Poppins';
+    src: url('../fonts/poppins/poppins-v24-latin-300.woff2') format('woff2');
+    font-weight: 300;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Poppins';
+    src: url('../fonts/poppins/poppins-v24-latin-regular.woff2') format('woff2');
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Poppins';
+    src: url('../fonts/poppins/poppins-v24-latin-500.woff2') format('woff2');
+    font-weight: 500;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Poppins';
+    src: url('../fonts/poppins/poppins-v24-latin-600.woff2') format('woff2');
+    font-weight: 600;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Poppins';
+    src: url('../fonts/poppins/poppins-v24-latin-700.woff2') format('woff2');
+    font-weight: 700;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Poppins';
+    src: url('../fonts/poppins/poppins-v24-latin-800.woff2') format('woff2');
+    font-weight: 800;
+    font-style: normal;
+    font-display: swap;
+}
+
+/* Montserrat - Urban elegance */
+@font-face {
+    font-family: 'Montserrat';
+    src: url('../fonts/montserrat/montserrat-v31-latin-300.woff2') format('woff2');
+    font-weight: 300;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Montserrat';
+    src: url('../fonts/montserrat/montserrat-v31-latin-regular.woff2') format('woff2');
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Montserrat';
+    src: url('../fonts/montserrat/montserrat-v31-latin-500.woff2') format('woff2');
+    font-weight: 500;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Montserrat';
+    src: url('../fonts/montserrat/montserrat-v31-latin-600.woff2') format('woff2');
+    font-weight: 600;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Montserrat';
+    src: url('../fonts/montserrat/montserrat-v31-latin-700.woff2') format('woff2');
+    font-weight: 700;
+    font-style: normal;
+    font-display: swap;
+}
+
+/* Inter - UI optimized sans-serif */
+@font-face {
+    font-family: 'Inter';
+    src: url('../fonts/inter/Inter-Light.woff2') format('woff2');
+    font-weight: 300;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Inter';
+    src: url('../fonts/inter/Inter-Regular.woff2') format('woff2');
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Inter';
+    src: url('../fonts/inter/Inter-Medium.woff2') format('woff2');
+    font-weight: 500;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Inter';
+    src: url('../fonts/inter/Inter-SemiBold.woff2') format('woff2');
+    font-weight: 600;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Inter';
+    src: url('../fonts/inter/Inter-Bold.woff2') format('woff2');
+    font-weight: 700;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Inter';
+    src: url('../fonts/inter/Inter-ExtraBold.woff2') format('woff2');
+    font-weight: 800;
+    font-style: normal;
+    font-display: swap;
+}
+
+
+/* =============================================================================
+   SCRIPT/DECORATIVE FONTS
+   ============================================================================= */
+
+/* Ballet - Elegant formal script */
+@font-face {
+    font-family: 'Ballet';
+    src: url('../fonts/ballet/ballet-v30-latin-regular.woff2') format('woff2');
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+}
+
+/* Fleur de Leah - Romantic script */
+@font-face {
+    font-family: 'Fleur De Leah';
+    src: url('../fonts/fleur-de-leah/fleur-de-leah-v11-latin-regular.woff2') format('woff2');
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+}
+
+/* Fasthand - Casual handwritten */
+@font-face {
+    font-family: 'Fasthand';
+    src: url('../fonts/fast-hand/fasthand-v33-latin-regular.woff2') format('woff2');
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+}
+
+/* Amatic SC - Hand-drawn caps */
+@font-face {
+    font-family: 'Amatic SC';
+    src: url('../fonts/amatic-sc/amatic-sc-v28-latin-regular.woff2') format('woff2');
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Amatic SC';
+    src: url('../fonts/amatic-sc/amatic-sc-v28-latin-700.woff2') format('woff2');
+    font-weight: 700;
+    font-style: normal;
+    font-display: swap;
+}
+
+/* Italianno - Formal calligraphy */
+@font-face {
+    font-family: 'Italianno';
+    src: url('../fonts/italianno/italianno-v18-latin-regular.woff2') format('woff2');
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+}
+
+/* Dela Gothic One - Bold Japanese-inspired display */
+@font-face {
+    font-family: 'Dela Gothic One';
+    src: url('../fonts/dela-gothic-one/dela-gothic-one-v19-latin-regular.woff2') format('woff2');
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+}
+
+/* Rubik Glitch - Glitch effect display */
+@font-face {
+    font-family: 'Rubik Glitch';
+    src: url('../fonts/rubik-glitch/rubik-glitch-v2-latin-regular.woff2') format('woff2');
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+}

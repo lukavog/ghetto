@@ -1,0 +1,954 @@
+/* =============================================================================
+   BASE TYPOGRAPHY
+   ============================================================================= */
+
+body {
+    font-family: var(--font-family-body);
+    font-size: var(--font-size-base);
+    line-height: var(--line-height-normal);
+    color: var(--text-primary);
+}
+
+h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-family-heading);
+    font-weight: var(--font-weight-semibold);
+    line-height: var(--line-height-tight);
+    color: var(--text-primary);
+}
+
+h1 {
+    font-family: var(--font-family-brand);
+}
+
+code, pre, kbd, samp {
+    font-family: var(--font-family-mono);
+}
+
+
+/* =============================================================================
+   FONT UTILITY CLASSES
+   ============================================================================= */
+
+/* Role-based font utilities */
+.font-body {
+    font-family: var(--font-family-body) !important;
+}
+
+.font-heading {
+    font-family: var(--font-family-heading) !important;
+}
+
+.font-brand {
+    font-family: var(--font-family-brand) !important;
+}
+
+.font-mono {
+    font-family: var(--font-family-mono) !important;
+}
+
+/* Tech/Futuristic fonts */
+.font-orbitron {
+    font-family: var(--font-family-orbitron) !important;
+}
+
+.font-audiowide {
+    font-family: var(--font-family-audiowide) !important;
+}
+
+.font-quantico {
+    font-family: var(--font-family-quantico) !important;
+}
+
+.font-electrolize {
+    font-family: var(--font-family-electrolize) !important;
+}
+
+/* Clean/Modern fonts */
+.font-roboto {
+    font-family: var(--font-family-roboto) !important;
+}
+
+.font-poppins {
+    font-family: var(--font-family-poppins) !important;
+}
+
+.font-montserrat {
+    font-family: var(--font-family-montserrat) !important;
+}
+
+.font-inter {
+    font-family: var(--font-family-inter) !important;
+}
+
+/* Script/Decorative fonts */
+.font-ballet {
+    font-family: var(--font-family-ballet) !important;
+}
+
+.font-fleur {
+    font-family: var(--font-family-fleur) !important;
+}
+
+.font-fasthand {
+    font-family: var(--font-family-fasthand) !important;
+}
+
+.font-amatic {
+    font-family: var(--font-family-amatic) !important;
+}
+
+.font-italianno {
+    font-family: var(--font-family-italianno) !important;
+}
+
+.font-dela {
+    font-family: var(--font-family-dela) !important;
+}
+
+.font-rubik-glitch {
+    font-family: var(--font-family-rubik-glitch) !important;
+}
+
+/* Brand font presets for common use cases */
+.brand-logo {
+    font-family: var(--font-family-brand);
+    font-weight: var(--font-weight-normal);
+    letter-spacing: var(--letter-spacing-wide);
+}
+
+.brand-hero {
+    font-family: var(--font-family-brand);
+    font-size: var(--font-size-5xl);
+    font-weight: var(--font-weight-normal);
+    line-height: var(--line-height-tight);
+}
+
+.brand-tagline {
+    font-family: var(--font-family-tagline);
+    font-size: var(--font-size-2xl);
+    font-weight: var(--font-weight-normal);
+}
+
+@media (max-width: 767.98px) {
+    .brand-hero {
+        font-size: var(--font-size-4xl);
+    }
+    .brand-tagline {
+        font-size: var(--font-size-xl);
+    }
+}
+
+
+/* =============================================================================
+   HEADER / NAVIGATION
+   ============================================================================= */
+
+/* Apply brand font to navbar brand (logo/site name) */
+.navbar-brand {
+    font-family: var(--font-family-brand) !important;
+}
+
+/* Apply tagline font to navbar tagline */
+.navbar-brand-tagline {
+    font-family: var(--font-family-tagline) !important;
+}
+
+/* Apply menu font to LEFT navigation items */
+.navbar-nav.me-auto .nav-link {
+    font-family: var(--font-family-menu-left) !important;
+}
+
+/* Apply menu font to CENTER navigation items */
+.navbar-nav.mx-auto .nav-link {
+    font-family: var(--font-family-menu-center) !important;
+}
+
+/* Apply menu font to RIGHT navigation items */
+.navbar-nav.ms-auto .nav-link {
+    font-family: var(--font-family-menu-right) !important;
+}
+
+/* Dropdown items inherit from their zone */
+.navbar-nav.me-auto .dropdown-menu .dropdown-item {
+    font-family: var(--font-family-menu-left) !important;
+}
+.navbar-nav.mx-auto .dropdown-menu .dropdown-item {
+    font-family: var(--font-family-menu-center) !important;
+}
+.navbar-nav.ms-auto .dropdown-menu .dropdown-item {
+    font-family: var(--font-family-menu-right) !important;
+}
+
+
+/* =============================================================================
+   LAYOUT
+   ============================================================================= */
+
+main > .container {
+    padding: var(--space-8) var(--space-4) var(--space-5);
+}
+
+/* Offset main content when sticky header is enabled
+   JavaScript (header.js) sets --dynamic-header-offset based on actual header height.
+   Falls back to CSS variable values if JS hasn't run yet. */
+body.has-sticky-header main {
+    padding-top: var(--dynamic-header-offset, calc(var(--header-height) + var(--space-4)));
+}
+
+/* Mobile adjustment for sticky header - same pattern with fallback */
+@media (max-width: 767.98px) {
+    body.has-sticky-header main {
+        padding-top: var(--dynamic-header-offset, calc(var(--header-height-mobile) + var(--space-4)));
+    }
+}
+
+/* Breadcrumb styling */
+.breadcrumb-nav {
+    margin-bottom: var(--space-4);
+}
+
+.breadcrumb {
+    background-color: transparent;
+    padding: var(--space-2) 0;
+    margin-bottom: 0;
+    font-size: var(--font-size-sm);
+}
+
+.breadcrumb-item a {
+    color: var(--link-default);
+    text-decoration: none;
+}
+
+.breadcrumb-item a:hover {
+    color: var(--link-hover);
+    text-decoration: underline;
+}
+
+.breadcrumb-item.active {
+    color: var(--text-muted);
+}
+
+.breadcrumb-item + .breadcrumb-item::before {
+    color: var(--text-tertiary);
+}
+
+.footer {
+    background-color: var(--bg-secondary);
+    font-size: var(--font-size-sm);
+    /* height: 60px; */
+}
+
+.footer > .container {
+    padding-right: var(--space-4);
+    padding-left: var(--space-4);
+}
+
+.not-set {
+    color: var(--color-error-500);
+    font-style: italic;
+}
+
+/* add sorting icons to gridview sort links */
+a.asc:after, a.desc:after {
+    content: '';
+    left: 3px;
+    display: inline-block;
+    width: 0;
+    height: 0;
+    border: solid 5px transparent;
+    margin: 4px 4px 2px 4px;
+    background: transparent;
+}
+
+a.asc:after {
+    border-bottom: solid 7px var(--text-primary);
+    border-top-width: 0;
+}
+
+a.desc:after {
+    border-top: solid 7px var(--text-primary);
+    border-bottom-width: 0;
+}
+
+.grid-view th {
+    white-space: nowrap;
+}
+
+.hint-block {
+    display: block;
+    margin-top: var(--space-1);
+    color: var(--text-muted);
+}
+
+.error-summary {
+    color: var(--color-error-700);
+    background: var(--color-error-50);
+    border-left: 3px solid var(--color-error-100);
+    padding: var(--space-2) var(--space-5);
+    margin: 0 0 var(--space-4) 0;
+}
+
+/* align the logout "link" (button in form) of the navbar */
+.nav li > form > button.logout {
+    padding-top: var(--space-2);
+    color: var(--text-tertiary);
+}
+
+@media(max-width:767px) {
+    .nav li > form > button.logout {
+        display:block;
+        text-align: left;
+        width: 100%;
+        padding: 10px 0;
+    }
+}
+
+.nav > li > form > button.logout:focus,
+.nav > li > form > button.logout:hover {
+    text-decoration: none;
+    color: var(--text-secondary);
+}
+
+.nav > li > form > button.logout:focus {
+    outline: none;
+}
+
+.form-group {
+    margin-bottom: var(--space-4);
+}
+
+/* ==========================================================================
+   General Card Styles (Global)
+   ========================================================================== */
+
+/* Base card improvements */
+.card {
+    background-color: var(--card-bg);
+    border-color: var(--border-default);
+}
+
+/* Light mode cards - subtle shadow and distinct from background */
+[data-theme="light"] .card {
+    background-color: #ffffff;
+    border: 1px solid rgba(0, 0, 0, 0.08);
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.04), 0 1px 2px rgba(0, 0, 0, 0.06);
+}
+
+/* Dark mode cards - elevated appearance */
+[data-theme="dark"] .card {
+    background-color: var(--bg-secondary);
+    border: 1px solid rgba(255, 255, 255, 0.06);
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2), 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+/* Card headers */
+.card-header {
+    background-color: var(--bg-tertiary);
+    border-bottom-color: var(--border-default);
+}
+
+[data-theme="light"] .card-header {
+    background-color: rgba(0, 0, 0, 0.02);
+}
+
+[data-theme="dark"] .card-header {
+    background-color: rgba(0, 0, 0, 0.15);
+    border-bottom-color: rgba(255, 255, 255, 0.05);
+}
+
+/* Card footers */
+.card-footer {
+    background-color: var(--bg-tertiary);
+    border-top-color: var(--border-default);
+}
+
+[data-theme="light"] .card-footer {
+    background-color: rgba(0, 0, 0, 0.02);
+}
+
+[data-theme="dark"] .card-footer {
+    background-color: rgba(0, 0, 0, 0.15);
+    border-top-color: rgba(255, 255, 255, 0.05);
+}
+
+/* Fix bg-light in dark mode (stat boxes, etc.) */
+[data-theme="dark"] .bg-light {
+    background-color: rgba(255, 255, 255, 0.06) !important;
+}
+
+[data-theme="dark"] .bg-light .text-muted {
+    color: rgba(255, 255, 255, 0.6) !important;
+}
+
+[data-theme="dark"] .bg-light .text-dark {
+    color: var(--text-primary) !important;
+}
+
+/* Fix bg-white in dark mode */
+[data-theme="dark"] .bg-white {
+    background-color: var(--bg-secondary) !important;
+}
+
+/* ==========================================================================
+   Content System Styles
+   ========================================================================== */
+
+/* Content header */
+.content-header {
+    padding-bottom: var(--space-4);
+    border-bottom: 1px solid var(--border-color);
+    margin-bottom: var(--space-5);
+}
+
+.content-header .display-5 {
+    font-weight: 600;
+    color: var(--text-primary);
+}
+
+/* Content item cards */
+.content-item.card {
+    transition: transform var(--duration-200) var(--ease-in-out), box-shadow var(--duration-200) var(--ease-in-out);
+    border: 1px solid var(--border-color);
+}
+
+.content-item.card:hover {
+    transform: translateY(-2px);
+    box-shadow: var(--shadow-md);
+}
+
+.content-item .card-img-top {
+    height: 200px;
+    object-fit: cover;
+}
+
+.content-item .card-title a {
+    color: var(--text-primary);
+}
+
+.content-item .card-title a:hover {
+    color: var(--link-hover);
+}
+
+.content-item-meta {
+    font-size: var(--font-size-sm);
+}
+
+/* Content article view */
+.content-article {
+    background: var(--card-bg);
+    border-radius: var(--border-radius-lg);
+    padding: var(--space-5);
+    border: 1px solid var(--border-color);
+}
+
+.content-title {
+    font-size: 2.5rem;
+    font-weight: 700;
+    line-height: 1.2;
+    margin-bottom: var(--space-3);
+}
+
+.content-meta {
+    font-size: var(--font-size-sm);
+}
+
+/* Content body - rendered blocks */
+.content-body {
+    line-height: 1.8;
+    font-size: 1.1rem;
+}
+
+.content-body h2,
+.content-body h3,
+.content-body h4 {
+    margin-top: var(--space-5);
+    margin-bottom: var(--space-3);
+    font-weight: 600;
+}
+
+.content-body p {
+    margin-bottom: var(--space-4);
+}
+
+.content-body img {
+    max-width: 100%;
+    height: auto;
+    border-radius: var(--border-radius-md);
+}
+
+/* Block styling */
+.content-heading {
+    margin-top: var(--space-5);
+    margin-bottom: var(--space-3);
+    font-weight: 600;
+    color: var(--text-primary);
+}
+
+.content-paragraph {
+    margin-bottom: var(--space-4);
+    line-height: 1.8;
+}
+
+.content-quote {
+    border-left: 4px solid var(--color-primary-500);
+    padding: var(--space-4) var(--space-5);
+    margin: var(--space-5) 0;
+    background: var(--bg-secondary);
+    border-radius: 0 var(--border-radius-md) var(--border-radius-md) 0;
+}
+
+.content-quote p {
+    font-style: italic;
+    font-size: 1.15rem;
+    margin-bottom: var(--space-2);
+}
+
+.content-quote footer {
+    font-size: var(--font-size-sm);
+    color: var(--text-muted);
+}
+
+.content-list {
+    margin: var(--space-4) 0;
+    padding-left: var(--space-5);
+}
+
+.content-list li {
+    margin-bottom: var(--space-2);
+    line-height: 1.7;
+}
+
+.content-callout {
+    padding: var(--space-4);
+    border-radius: var(--border-radius-md);
+    margin: var(--space-4) 0;
+}
+
+.content-callout.callout-info {
+    background: rgba(var(--bs-info-rgb), 0.1);
+    border: 1px solid rgba(var(--bs-info-rgb), 0.3);
+}
+
+.content-callout.callout-warning {
+    background: rgba(var(--bs-warning-rgb), 0.1);
+    border: 1px solid rgba(var(--bs-warning-rgb), 0.3);
+}
+
+.content-callout.callout-danger {
+    background: rgba(var(--bs-danger-rgb), 0.1);
+    border: 1px solid rgba(var(--bs-danger-rgb), 0.3);
+}
+
+.content-callout.callout-tip {
+    background: rgba(var(--bs-success-rgb), 0.1);
+    border: 1px solid rgba(var(--bs-success-rgb), 0.3);
+}
+
+.content-image {
+    margin: var(--space-5) 0;
+    text-align: center;
+}
+
+.content-image img {
+    border-radius: var(--border-radius-md);
+    box-shadow: var(--shadow-sm);
+}
+
+.content-image figcaption {
+    margin-top: var(--space-2);
+    font-size: var(--font-size-sm);
+    color: var(--text-muted);
+}
+
+.content-gallery {
+    margin: var(--space-5) 0;
+}
+
+.content-gallery .gallery-item {
+    margin-bottom: 0;
+}
+
+.content-gallery img {
+    border-radius: var(--border-radius-md);
+    transition: transform var(--duration-200) var(--ease-in-out);
+}
+
+.content-gallery img:hover {
+    transform: scale(1.02);
+}
+
+.content-divider {
+    border: none;
+    border-top: 2px solid var(--border-color);
+    margin: var(--space-6) 0;
+}
+
+/* Author card */
+.author-card {
+    background: var(--bg-secondary);
+    border: 1px solid var(--border-color);
+}
+
+/* Comments section */
+.comments-section {
+    padding-top: var(--space-5);
+    border-top: 1px solid var(--border-color);
+}
+
+.comment-item {
+    background: var(--card-bg);
+    border: 1px solid var(--border-color);
+}
+
+.comment-body {
+    line-height: 1.7;
+}
+
+/* Related content */
+.related-item {
+    padding-bottom: var(--space-3);
+    border-bottom: 1px solid var(--border-color);
+}
+
+.related-item:last-child {
+    border-bottom: none;
+    padding-bottom: 0;
+}
+
+.related-item h6 a {
+    color: var(--text-primary);
+}
+
+.related-item h6 a:hover {
+    color: var(--link-hover);
+}
+
+/* Tags in sidebar */
+.content-tags .badge {
+    font-size: var(--font-size-sm);
+    font-weight: 400;
+    padding: 0.4em 0.8em;
+}
+
+.content-tags .badge:hover {
+    opacity: 0.8;
+}
+
+/* Responsive adjustments */
+@media (max-width: 991.98px) {
+    .content-title {
+        font-size: 2rem;
+    }
+
+    .content-article {
+        padding: var(--space-4);
+    }
+}
+
+@media (max-width: 767.98px) {
+    .content-title {
+        font-size: 1.75rem;
+    }
+
+    .content-item .card-img-top {
+        height: 160px;
+    }
+}
+
+/* ==========================================================================
+   Content Widget Styles
+   ========================================================================== */
+
+.content-widget {
+    margin-bottom: var(--space-5);
+}
+
+.content-widget-header {
+    border-bottom: 1px solid var(--border-color);
+    padding-bottom: var(--space-3);
+}
+
+.content-widget-title {
+    font-weight: 600;
+    color: var(--text-primary);
+}
+
+.content-widget-more-link {
+    font-size: var(--font-size-sm);
+    text-decoration: none;
+    color: var(--link-default);
+}
+
+.content-widget-more-link:hover {
+    color: var(--link-hover);
+}
+
+/* List layout */
+.content-widget-list .content-widget-item {
+    padding-bottom: var(--space-3);
+    border-bottom: 1px solid var(--border-color);
+}
+
+.content-widget-list .content-widget-item:last-child {
+    border-bottom: none;
+    padding-bottom: 0;
+}
+
+.content-widget-list .content-widget-item-title a {
+    color: var(--text-primary);
+}
+
+.content-widget-list .content-widget-item-title a:hover {
+    color: var(--link-hover);
+}
+
+/* Grid layout */
+.content-widget-grid .content-widget-item {
+    transition: transform var(--duration-200) var(--ease-in-out), box-shadow var(--duration-200) var(--ease-in-out);
+    border: 1px solid var(--border-color);
+}
+
+.content-widget-grid .content-widget-item:hover {
+    transform: translateY(-3px);
+    box-shadow: var(--shadow-md);
+}
+
+.content-widget-grid .card-title a {
+    color: var(--text-primary);
+}
+
+/* Cards layout (horizontal) */
+.content-widget-cards .card-horizontal {
+    border: 1px solid var(--border-color);
+    transition: box-shadow var(--duration-200) var(--ease-in-out);
+}
+
+.content-widget-cards .card-horizontal:hover {
+    box-shadow: var(--shadow-sm);
+}
+
+.content-widget-cards .card-title a {
+    color: var(--text-primary);
+}
+
+/* Carousel layout */
+.content-widget-carousel {
+    border-radius: var(--border-radius-lg);
+    overflow: hidden;
+}
+
+.content-widget-carousel .carousel-caption {
+    background: linear-gradient(transparent, rgba(0, 0, 0, 0.7));
+    left: 0;
+    right: 0;
+    bottom: 0;
+    padding: var(--space-5);
+    text-align: left;
+}
+
+.content-widget-carousel .carousel-caption h5 a:hover {
+    text-decoration: underline;
+}
+
+.content-widget-carousel .carousel-indicators {
+    margin-bottom: var(--space-2);
+}
+
+.content-widget-carousel .carousel-indicators button {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+}
+
+/* ==========================================================================
+   Feature Page Sidebar
+   ========================================================================== */
+
+/* Override Bootstrap's sticky-top z-index to stay below header dropdowns */
+.site-feature .sticky-top {
+    z-index: 100; /* Much lower than header dropdowns (1040) and navbar (1030) */
+}
+
+/* ==========================================================================
+   Notification Page Styles
+   ========================================================================== */
+
+.notification-index .card {
+    background-color: var(--card-bg);
+    border-color: var(--card-border);
+}
+
+.notification-index .list-group-item {
+    background-color: var(--bg-primary);
+    border-color: var(--border-default);
+    color: var(--text-primary);
+}
+
+/* Notification item styling (page view) */
+.notification-index .notification-item {
+    background-color: var(--bg-primary);
+    border-color: var(--border-default);
+}
+
+.notification-index .notification-item:hover {
+    background-color: var(--bg-tertiary);
+}
+
+/* Unread notification styling (page view) */
+.notification-index .notification-unread {
+    background-color: var(--bg-secondary);
+    border-left: 3px solid var(--color-primary-500);
+}
+
+.notification-index .notification-unread:hover {
+    background-color: var(--bg-tertiary);
+}
+
+/* Dark theme unread notifications */
+[data-theme="dark"] .notification-index .notification-unread {
+    background-color: var(--color-primary-950);
+    border-left-color: var(--color-primary-400);
+}
+
+[data-theme="dark"] .notification-index .notification-unread:hover {
+    background-color: var(--color-primary-900);
+}
+
+/* Notification page text colors */
+.notification-index h6 {
+    color: var(--text-primary);
+}
+
+.notification-index .text-muted {
+    color: var(--text-muted) !important;
+}
+
+/* Badge in notifications */
+.notification-index .badge.bg-primary {
+    background-color: var(--color-primary-500) !important;
+}
+
+/* Action buttons */
+.notification-index .btn-outline-secondary {
+    border-color: var(--border-default);
+    color: var(--text-secondary);
+}
+
+.notification-index .btn-outline-secondary:hover {
+    background-color: var(--bg-tertiary);
+    color: var(--text-primary);
+}
+
+/* Empty state card */
+.notification-index .card-body.text-center {
+    background-color: var(--bg-secondary);
+}
+
+/* ==========================================================================
+   Primary Button Overrides (Design Tokens)
+   ========================================================================== */
+
+/* Override Bootstrap's primary button to use design token colors */
+.btn-primary {
+    --bs-btn-bg: var(--color-primary-600);
+    --bs-btn-border-color: var(--color-primary-600);
+    --bs-btn-hover-bg: var(--color-primary-700);
+    --bs-btn-hover-border-color: var(--color-primary-700);
+    --bs-btn-active-bg: var(--color-primary-800);
+    --bs-btn-active-border-color: var(--color-primary-800);
+    --bs-btn-disabled-bg: var(--color-primary-400);
+    --bs-btn-disabled-border-color: var(--color-primary-400);
+}
+
+.btn-outline-primary {
+    --bs-btn-color: var(--color-primary-600);
+    --bs-btn-border-color: var(--color-primary-600);
+    --bs-btn-hover-bg: var(--color-primary-600);
+    --bs-btn-hover-border-color: var(--color-primary-600);
+    --bs-btn-active-bg: var(--color-primary-700);
+    --bs-btn-active-border-color: var(--color-primary-700);
+}
+
+/* Dark theme adjustments for primary buttons */
+[data-theme="dark"] .btn-primary {
+    --bs-btn-bg: var(--color-primary-500);
+    --bs-btn-border-color: var(--color-primary-500);
+    --bs-btn-hover-bg: var(--color-primary-400);
+    --bs-btn-hover-border-color: var(--color-primary-400);
+    --bs-btn-active-bg: var(--color-primary-600);
+    --bs-btn-active-border-color: var(--color-primary-600);
+}
+
+[data-theme="dark"] .btn-outline-primary {
+    --bs-btn-color: var(--color-primary-400);
+    --bs-btn-border-color: var(--color-primary-400);
+    --bs-btn-hover-bg: var(--color-primary-500);
+    --bs-btn-hover-border-color: var(--color-primary-500);
+    --bs-btn-active-bg: var(--color-primary-600);
+    --bs-btn-active-border-color: var(--color-primary-600);
+}
+
+/* ==========================================================================
+   User Settings Page Styles
+   ========================================================================== */
+
+/* Settings sidebar navigation */
+.user-settings .nav-pills .nav-link {
+    color: var(--text-secondary);
+    border-radius: var(--radius-md);
+    transition: var(--transition-colors);
+}
+
+.user-settings .nav-pills .nav-link:hover {
+    background-color: var(--bg-tertiary);
+    color: var(--text-primary);
+}
+
+.user-settings .nav-pills .nav-link.active {
+    background-color: var(--color-primary-600);
+    color: var(--color-neutral-0);
+}
+
+[data-theme="dark"] .user-settings .nav-pills .nav-link.active {
+    background-color: var(--color-primary-500);
+}
+
+/* ==========================================================================
+   User Profile Page Styles
+   ========================================================================== */
+
+/* Profile avatar placeholder with primary color */
+.user-profile .avatar-placeholder {
+    background-color: var(--color-primary-500) !important;
+    color: var(--color-neutral-0) !important;
+}
+
+[data-theme="dark"] .user-profile .avatar-placeholder {
+    background-color: var(--color-primary-400) !important;
+}
+
+/* Avatar size utilities */
+.avatar-sm {
+    width: 50px !important;
+    height: 50px !important;
+}
+
+.avatar-md {
+    width: 80px !important;
+    height: 80px !important;
+}
+
+.avatar-lg {
+    width: 100px !important;
+    height: 100px !important;
+}
+
+.avatar-xl {
+    width: 150px !important;
+    height: 150px !important;
+}
+
+/* Avatar image utility (for actual images, not placeholders) */
+.avatar-img {
+    object-fit: cover !important;
+}

@@ -1,0 +1,16 @@
+/runtime/*
+!/runtime/.gitkeep
+/web/assets/*
+!/web/assets/.gitkeep
+/web/uploads/*
+!/web/uploads/.gitkeep
+.env
+.idea/
+.vscode/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+/vendor/
+/node_modules/
+/web/debug/
